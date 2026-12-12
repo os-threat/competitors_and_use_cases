@@ -59,22 +59,23 @@ Same marking. "Yes" follows the profile or the CyberExchange extract. A shared N
 
 | Feature | OS Threat | Where | Filigran | Where |
 | --- | --- | --- | --- | --- |
-| STIX threat-intelligence store | yes | OS-Triage, base dialect | yes | OpenCTI knowledge hypergraph |
-| Native STIX incident and sighting, able to be sent to ASD, GCHQ, or CISA | yes | OS-Triage |  | OpenCTI lists incident-related categories. The OS Threat deck says an incident itself is outside the STIX set OpenCTI shares |
-| Eight dialects on one incident, including ATLAS, Malware MBC, Indicators of Behavior, Attack Flow, and the US DoD incident model | yes | OS-Triage |  | OpenCTI describes standard STIX and ATT&CK |
-| Attack Navigator, ATLAS Navigator, Malware MBC Navigator, and Attack Flow Builder as iframes. Objects are dragged into the sighting or incident | yes | OS-Triage |  |  |
-| Evidence model for analysis of competing hypotheses | yes | OS-Triage |  |  |
-| OCSF summary alerts from a SIEM, able to start an incident, a hunt, or a playbook | yes | OS-Alert |  |  |
-| Hunt language across many SIEMs (Kestrel and STIX-Shifter, 35 systems on the source deck) | yes | Platform |  |  |
-| CACAO playbooks, designed in Roaster and run by SOARCA | yes | Platform |  | OpenCTI lists automation and case management, not CACAO |
-| Malware static analysis, dynamic sandbox, and reverse engineering (capa, CAPE v2, Ghidra), read out as ATT&CK and MBC | yes | Platform |  |  |
-| OSINT collection: DSL sequences of CLI apps and OSINT APIs, each option available, results folded into one context graph | yes | OS-Scan |  | OpenCTI ingests intelligence feeds. It does not describe a CLI or OSINT-API workbench |
-| Attack-surface scanning, without software-update protection | yes | OS-Scan |  |  |
+| Standard-based - STIX threat-intelligence store | yes | OS-Triage, knowledge graph | yes | OpenCTI knowledge hypergraph |
+| Standard-based - Stix Sighting, report to ASD, GCHQ, or CISA | yes | OS-Triage | yes  | OpenCTI only does Threat intel (Sightings) |
+| Standard-based - STIX Incident, report to ASD, GCHQ, or CISA | yes | OS-Triage | no  | OpenCTI has a custom Incident model, which is not reported |
+| Number of Stix dialects supported | 8 | OS-Triage | 2 | OpenCTI describes standard STIX and ATT&CK |
+| 3rd party iframes, where objects are dragged into the sighting or incident | 5 | Attack Navigator, ATLAS Navigator, Malware MBC Navigator, and Attack Flow Builder | 1 | Attack Navigator |
+| Evidence model for analysis of competing hypotheses | yes | OS-Triage | no |  They can read it, but not produce it|
+| Standards-based - OCSF summary alerts from a SIEM | yes | OS-Alert | no | OpenCTI has a custom Alert model, which is not reported |
+| Standards-based - Hunt language across multiple (35) SIEMs | yes | Kestrel in Jupyter Notebook, Stix-Shifter in platform | no  | OpenCTI has no Hunt model |
+| Standards-based - SOAR automated playbooks | yes | Platform |  | OpenCTI lists automation and case management, not CACAO |
+| Standards-based - Malware analysis, read out as ATT&CK and MBC | yes | ATT&CK and MBC objects from capa, CAPE v2, Ghidra and Virus Total | no | They only use Virus Total, and ATT&CK objects |
+| OSINT collection: DSL sequences of CLI apps and OSINT APIs, each option available, results folded into one context graph | yes | OS-Scan | no | Open CTI does not have OSINT collection |
+| Attack-surface scanning, without software-update protection | yes | OS-Scan | no |  Only through an OpenBAS exercise |
 | Adversary emulation | yes | Caldera, called by OS-Scan | yes | OpenBAS. The OpenBAS page lists Caldera as an integration |
-| Exercise feedback, team skill building, and post-exercise improvement |  |  | yes | OpenBAS. This is the text behind `PR.AT` and `ID.IM` |
-| Named risk product driven by threat intelligence |  | Risk findings are scan results, Caldera tests, and a CSET posture report, all under `ID.RA` | yes | OpenERM, two features, tagged only `ID.RA`, described as scheduled for early 2025 |
-| NIST posture evaluation written up from a control questionnaire | yes | CISA CSET on the platform |  | OpenBAS evaluates posture by exercising people and tools, not by a CSET-style control report |
-| Defence graph for one incident (D3FEND CAD) | yes | Platform, used against an OS-Triage incident |  |  |
+| Exercise feedback, team skill building, and post-exercise improvement | no | Futrue opportunity | yes | OpenBAS. This is the text behind `PR.AT` and `ID.IM` |
+| Named risk product driven by threat intelligence | yes | Risk findings are scan results, Caldera tests, and a CSET posture report, all under `ID.RA` | yes | OpenERM, two features, tagged only `ID.RA`, described as scheduled for early 2025 |
+| Critical Industries - NIST posture evaluation  | yes | CISA CSET on the platform | no | OpenCTI fdoes not support Critical Enterprise reporting |
+| Defence graph for one incident (D3FEND CAD) | yes | Platform, used against an OS-Triage incident | no | OpenCTI can connect to Mitre D3FEND, not use its tools directly |
 
 ## How the shared categories differ
 

@@ -74,17 +74,19 @@ Filigran's OpenCTI stores threat intelligence that has already been collected. O
 
 ### Attack-surface scanning
 
-| Feature | OS Threat | Filigran | Attack Surface Protection | Maltego |
-| --- | --- | --- | --- | --- |
-| Discover internet-facing assets | yes |  | yes |  |
-| Continuous discovery | yes, scan sequences |  | yes |  |
-| Prioritize exposures with threat intelligence | yes, context graph plus Caldera when the sequence includes a test |  | yes, the extract's main claim |  |
-| Software-update or MDM protection |  |  | not named in the extract |  |
-| NIST categories for this job | ID.AM, DE.CM, ID.RA |  | ID.AM, DE.CM, ID.RA |  |
+| Feature | OS Threat | Filigran | Intel 471's ASP | 
+| --- | --- | --- | --- |
+| Discover Internal Assets | yes | no  | no |  
+| Discover internet-facing assets | yes | yes | yes |  
+| Continuous discovery | yes, scan sequences | no | yes |  
+| Automated Pen-Testing | yes | yes | no |  
+| Prioritize exposures with threat intelligence | yes, context graph  | no | yes |  
+| Software-update or MDM protection | no | no | yes |  
+| NIST categories for this job | ID.AM, DE.CM, ID.RA |  | ID.AM, DE.CM, ID.RA |  
 
-The category overlap with Attack Surface Protection is exact: the same three. The feature difference is the workflow. OS-Scan runs arbitrary CLI apps and OSINT APIs, including their options, and writes every result into one ontology. Attack Surface Protection describes Intel 471's own discovery, CTI, and a fixed set of enrichment APIs. Filigran lists none of this, which is why `ID.AM` is empty on the Filigran row.
+The category overlap with Intel 471's Attack Surface Protection is exact: the same three. The feature difference is the workflow. OS-Scan runs arbitrary CLI apps and OSINT APIs, including their options, and writes every result into one ontology. Attack Surface Protection describes Intel 471's own discovery, CTI, and a fixed set of enrichment APIs. Filigran lists none of this, which is why `ID.AM` is empty on the Filigran row.
 
-The OS Threat brief states that software-update protection is out of scope. The Attack Surface Protection extract does not name MDM or patch deployment either. It does describe prioritizing remediation of vulnerabilities and malware. That is prioritization, not a patcher. Neither page should be read as a software-update product.
+The OS Threat brief states that software-update protection is currently out of scope. 
 
 ### Threat intelligence
 
