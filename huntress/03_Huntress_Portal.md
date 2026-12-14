@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # Huntress Portal
 > Source: https://cyberexchange.ai/products/huntress-portal-f4b6 · generated 2026-12-12
 
@@ -41,3 +43,5 @@ The Huntress Managed Security Platform detects and responds to threats through a
 
 - Generated at the Pro plan level.
 - Some sections are reduced or omitted in this view, so this document may not reflect all data CyberExchange holds on this entity. The full view is available on the Complete plan and above.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

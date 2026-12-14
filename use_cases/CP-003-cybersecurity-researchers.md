@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # CP-003: Cybersecurity researchers
 
 Status: Draft
@@ -126,3 +128,5 @@ You confirmed that researchers who have a SIEM and EDR would find this particula
 The report does not print a percentage of professionals who have only a SIEM and EDR. EPP deployment is 56%, and the authors describe a typical EPP as next-generation antivirus plus endpoint detection and response. SIEM as an integration layer is a separate 46%. This draft does not add those figures together.
 
 XDR deployment is printed on the same chart and is not used here, because you named SIEM and EDR rather than XDR.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # CP-013: Standards-group participants
 
 Status: Draft
@@ -133,3 +135,5 @@ The sources state no time saved, percentage lift, or return. Excitement is not a
 Your ten MITRE names are the list for this use case. Attack Workbench is a platform service in a tab with a UI. That placement is your confirmation. The profiles do not name the service. The profile calls the Attack Flow iframe Attack Flow Builder. D3FEND is one of the ten, with the CAD iframe on the incident and the knowledge base and navigator on a platform tab.
 
 Your seven OASIS names are the list for this use case. The profile's matching columns say OASIS STIX 2.1 and OASIS OCA Indicators of Behaviour. "No other app does this", and "no other tool supports ten MITRE standards", are your confirmations. The competitor pages cover a named set. That set does not list either combination.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # ENT-006: OASIS
 
 Status: Draft
@@ -95,3 +97,5 @@ No committee vote or adoption figure is stated in the sources. Excitement is you
 The profile writes intel sharing as TAXII / MISP and does not, in that line, label TAXII as OASIS. Your list does.
 
 "No other app" is your confirmation. The competitor pages cover a named set, and that set does not list the seven together.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

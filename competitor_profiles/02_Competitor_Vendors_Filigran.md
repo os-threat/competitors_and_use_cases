@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # Filigran
 > Source: https://cyberexchange.ai/vendors/filigran-7874 · generated 2026-12-11
 
@@ -148,3 +150,5 @@ Some similar vendors to Filigran are:
 - CY4GATE
 - ANSEN
 - SynerComm
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

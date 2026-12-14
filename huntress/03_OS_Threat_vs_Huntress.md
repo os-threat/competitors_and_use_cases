@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # OS Threat vs Huntress
 
 Investor comparison of the month-12 OS Threat portfolio with Huntress. A **yes** means the product or company page lists the capability. An empty cell means the extract does not list it. There is no 0–5 score.
@@ -81,3 +83,5 @@ Managed SIEM lists threat hunting as coming soon. Managed EDR lists threat hunti
 OS Threat does not detect on the endpoint and does not replace Huntress for a customer who wants a SOC. Huntress does not, on these extracts, produce a STIX incident or an OCSF summary that another product can take. The two can sit in the same market only as different jobs: Huntress operates detection and the SIEM; OS Threat starts from a standard summary and files the incident for a national authority and the intel community.
 
 The Huntress agent is described in the Portal, Managed EDR, and Managed SIEM extracts: a lightweight proprietary agent for endpoint telemetry and for Windows event and syslog collection.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

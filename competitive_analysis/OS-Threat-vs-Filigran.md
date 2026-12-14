@@ -1,8 +1,10 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # OS Threat vs Filigran
 
 Comparison of the month-12 OS Threat portfolio with Filigran's three products. Filigran also appears beside the rest of the set in [OS Threat vs all competitors](OS-Threat-vs-All-Competitors.md). A **yes** means the product or company page lists the capability. An empty cell means it does not. There is no 0–5 score.
 
-OS Threat is [OS-Triage](OS-Triage.md), [OS-Scan](OS-Scan.md), [OS-Alert](OS-Alert.md), and the [OS Threat platform](OS-Threat-platform.md), rolled up for [OS Threat Pty Ltd](OS-Threat-Pty-Ltd.md). Filigran is OpenCTI, OpenBAS, and OpenERM, from `sources/.seed/`.
+OS Threat is [OS-Triage](../os_threat_profile/OS-Triage.md), [OS-Scan](../os_threat_profile/OS-Scan.md), [OS-Alert](../os_threat_profile/OS-Alert.md), and the [OS Threat platform](../os_threat_profile/OS-Threat-platform.md), rolled up for [OS Threat Pty Ltd](../os_threat_profile/OS-Threat-Pty-Ltd.md). Filigran is OpenCTI, OpenBAS, and OpenERM, from `sources/.seed/`.
 
 Filigran is a funded threat-intelligence company (about 290 staff, the XTM suite). OS Threat Pty Ltd is pre-funding, 5 staff, Sydney. This comparison is about listed product scope, not company scale.
 
@@ -92,3 +94,5 @@ Same marking. "Yes" follows the profile or the CyberExchange extract. A shared N
 Filigran lists 9 categories and OS Threat lists 8. That count favors Filigran by one name, `ID.IM`, with `PR.AT` exchanged against `ID.AM`.
 
 On the features in the table above, OS Threat lists the incident dialects, the four iframes, OCSF alerts, CACAO, the malware bench, OSINT collection, attack-surface scanning, and CSET. Filigran lists the threat-intelligence store, OpenBAS exercises and the training loop, and OpenERM. Simulation exists on both sides. OSINT collection does not appear on the Filigran side.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

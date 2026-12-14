@@ -1,8 +1,10 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # OS Threat vs all competitors
 
 Comparison of the month-12 OS Threat portfolio with every competitor in `sources/.seed/`, including Filigran. The Filigran portfolio is also written up on its own in [OS-Threat-vs-Filigran.md](OS-Threat-vs-Filigran.md). A **yes** means the page lists the capability. An empty cell means it does not. There is no 0–5 score.
 
-OS Threat is the union of [OS-Triage](OS-Triage.md), [OS-Scan](OS-Scan.md), [OS-Alert](OS-Alert.md), and the [platform](OS-Threat-platform.md). Company identity is in [OS-Threat-Pty-Ltd.md](OS-Threat-Pty-Ltd.md): OS Threat Pty Ltd, Sydney, 5 staff, pre-funding.
+OS Threat is the union of [OS-Triage](../os_threat_profile/OS-Triage.md), [OS-Scan](../os_threat_profile/OS-Scan.md), [OS-Alert](../os_threat_profile/OS-Alert.md), and the [platform](../os_threat_profile/OS-Threat-platform.md). Company identity is in [OS-Threat-Pty-Ltd.md](../os_threat_profile/OS-Threat-Pty-Ltd.md): OS Threat Pty Ltd, Sydney, 5 staff, pre-funding.
 
 Filigran in these tables is the union of OpenCTI, OpenBAS, and OpenERM. The other companies are Intel 471, GateWatcher, NetWitness, Ontic, and Flashpoint. The other products are Maltego Graph, Intel 471 Attack Surface Protection, GateWatcher CTI, Flashpoint Ignite, Ontic Converged Security Operations Console, Intel 471 TITAN, and NetWitness Orchestrator.
 
@@ -139,3 +141,5 @@ The feature split follows the job:
 - **NetWitness Orchestrator** is the response-workflow rival: orchestration and incident steps, without the STIX incident dialects or OSINT scanning.
 
 `RS.CO`, reporting outward, is listed for OS Threat and for Filigran through OpenCTI. It is not listed for any other company or product in this set. The OS-Triage claim underneath that shared category is the native incident and sighting for ASD, GCHQ, and CISA.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

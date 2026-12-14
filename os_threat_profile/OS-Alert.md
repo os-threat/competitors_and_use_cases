@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # OS-Alert
 
 Month-12 launch profile for the native OCSF alert application. This describes the product to be launched after twelve months of funding. It is the comparison source for OS-Alert.
@@ -58,4 +60,6 @@ OS-Alert is not a SIEM. It does not retain raw event detail, and it does not rep
 
 RS.MI is empty on this product on purpose. Mitigation belongs to the platform.
 
-Comparisons that use this profile: [OS Threat vs Filigran](OS-Threat-vs-Filigran.md), [OS Threat vs all competitors](OS-Threat-vs-All-Competitors.md).
+Comparisons that use this profile: [OS Threat vs Filigran](../competitive_analysis/OS-Threat-vs-Filigran.md), [OS Threat vs all competitors](../competitive_analysis/OS-Threat-vs-All-Competitors.md).
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # OS Threat platform
 
 Month-12 launch profile for the OS Threat Electron platform and the third-party applications it hosts. The three native applications, OS-Triage, OS-Scan, and OS-Alert, have their own profiles. This document is the comparison source for the platform.
@@ -82,4 +84,6 @@ The platform does not, by hosting these tools, perform software-update protectio
 
 The five iframes, including Attack Flow Builder and D3FEND CAD, are part of the OS-Triage UI, not separate platform products. The D3FEND knowledge base and navigator remain on this platform.
 
-Comparisons that use this profile: [OS Threat vs Filigran](OS-Threat-vs-Filigran.md), [OS Threat vs all competitors](OS-Threat-vs-All-Competitors.md).
+Comparisons that use this profile: [OS Threat vs Filigran](../competitive_analysis/OS-Threat-vs-Filigran.md), [OS Threat vs all competitors](../competitive_analysis/OS-Threat-vs-All-Competitors.md).
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

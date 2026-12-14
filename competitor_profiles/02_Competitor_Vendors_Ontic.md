@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # Ontic
 > Source: https://cyberexchange.ai/vendors/ontic-8c60 · generated 2026-12-11
 
@@ -124,3 +126,5 @@ _Showing 30 of 36._
 
 - Generated at the Pro plan level.
 - Some sections are reduced or omitted in this view, so this document may not reflect all data CyberExchange holds on this entity. The full view is available on the Complete plan and above.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # OS-Triage
 
 Month-12 launch profile for the native STIX incident application. This describes the product to be launched after twelve months of funding, grounded in the current prototype. It is the comparison source for OS-Triage. It does not restate the third-party services that live in [OS-Threat-platform.md](OS-Threat-platform.md).
@@ -92,4 +94,6 @@ Listed in the same way as the competitor product pages. A category is listed whe
 
 OS-Triage does not collect OSINT, scan an attack surface, query the SIEM, run malware, or emulate an adversary. Those are OS-Scan, OS-Alert, and the platform services.
 
-Comparisons that use this profile: [OS Threat vs Filigran](OS-Threat-vs-Filigran.md), [OS Threat vs all competitors](OS-Threat-vs-All-Competitors.md).
+Comparisons that use this profile: [OS Threat vs Filigran](../competitive_analysis/OS-Threat-vs-Filigran.md), [OS Threat vs all competitors](../competitive_analysis/OS-Threat-vs-All-Competitors.md).
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

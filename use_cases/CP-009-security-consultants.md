@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # CP-009: Security consultants
 
 Status: Draft
@@ -102,3 +104,5 @@ You confirmed that the width of that list is why this consultant would be attrac
 "Any" means the engagement may need a given component. It does not mean every engagement uses every component.
 
 The inbound intel interface remains the holding assumption from CP-004. A consultant who hunts from intel is using that assumption, not a new product.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

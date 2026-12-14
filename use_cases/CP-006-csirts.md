@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # CP-006: Computer security incident response teams
 
 Status: Draft
@@ -98,3 +100,5 @@ You confirmed that this is why a CSIRT would install OS Threat on a laptop even 
 ## Open questions
 
 The composer names "the company" and "the user" as views on an incident. It does not say that many companies are loaded in advance, or list identities, emails, and user accounts. It does record tasks, events, impacts, and evidence. It does not list provenance values such as SIEM, hunt, or framework. This draft treats the preload, the multi-company split, and those provenance examples as your confirmation. "Uniquely" is also your confirmation. The Filigran evidence note says that page can read the evidence model and does not produce it. That note is not a survey of every other product.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

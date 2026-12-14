@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # OS-Scan
 
 Month-12 launch profile for the native scanning and OSINT application. This describes the product to be launched after twelve months of funding, grounded in the current combined scanning, OSINT, and Caldera prototype. It is the comparison source for OS-Scan.
@@ -61,4 +63,6 @@ OS-Scan does not update software versions and does not include mobile-device man
 
 OS-Scan does not store the STIX incident, query OCSF alerts, or execute CACAO playbooks.
 
-Comparisons that use this profile: [OS Threat vs Filigran](OS-Threat-vs-Filigran.md), [OS Threat vs all competitors](OS-Threat-vs-All-Competitors.md).
+Comparisons that use this profile: [OS Threat vs Filigran](../competitive_analysis/OS-Threat-vs-Filigran.md), [OS Threat vs all competitors](../competitive_analysis/OS-Threat-vs-All-Competitors.md).
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # Huntress Managed SIEM
 > Source: https://cyberexchange.ai/products/huntress-managed-siem-f4b6 · generated 2026-12-12
 
@@ -62,3 +64,5 @@ Combines proprietary Smart Filtering technology to focus on collecting only rele
 
 - Generated at the Pro plan level.
 - Some sections are reduced or omitted in this view, so this document may not reflect all data CyberExchange holds on this entity. The full view is available on the Complete plan and above.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

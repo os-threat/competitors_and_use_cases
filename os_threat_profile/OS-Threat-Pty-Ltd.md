@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # OS Threat Pty Ltd
 
 Company rollup for the month-12 launch. Identity is as briefed. The tables add together the four product profiles. Feature prose stays in those profiles.
@@ -38,7 +40,7 @@ OS-Triage, OS-Scan, and OS-Alert are built in the CMS and Flow APIs. The platfor
 
 ## NIST CSF categories (8)
 
-Union of the categories in the four profiles, in the same form as a competitor vendor page. A product is named only where that profile lists the category. The company slide calls this set the NIST CSF categories aggregated in this company. There are eight. ID.IM is not one of them. Not claimed here: ID.IM, PR.AT, and software-update protection. The side-by-side marking against competitors is in [NIST-coverage.md](NIST-coverage.md).
+Union of the categories in the four profiles, in the same form as a competitor vendor page. A product is named only where that profile lists the category. The company slide calls this set the NIST CSF categories aggregated in this company. There are eight. ID.IM is not one of them. Not claimed here: ID.IM, PR.AT, and software-update protection. The side-by-side marking against competitors is in [NIST CSF coverage](../competitive_analysis/OS-Threat-NIST-coverage.md).
 
 | NIST CSF Categories | Products |
 | --- | --- |
@@ -87,3 +89,5 @@ One row per claim. The home profile is the only full description.
 Software-update protection and mobile-device management are not in the launch product. OS-Scan's attack-surface coverage is scanning only.
 
 The company does not claim a second copy of any feature above. Caldera the service is the platform. The scan step that calls it is OS-Scan. The OCSF query is OS-Alert. The incident is OS-Triage.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

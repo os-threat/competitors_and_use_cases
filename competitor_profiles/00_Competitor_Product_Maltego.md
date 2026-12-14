@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # Maltego Graph
 > Source: https://cyberexchange.ai/products/maltego-graph-0973 · generated 2026-12-11
 
@@ -49,3 +51,5 @@ Maltego Graph by Maltego Technologies supports complex investigations by central
 
 - Generated at the Pro plan level.
 - Some sections are reduced or omitted in this view, so this document may not reflect all data CyberExchange holds on this entity. The full view is available on the Complete plan and above.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

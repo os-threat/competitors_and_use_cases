@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # Huntress
 > Source: https://cyberexchange.ai/vendors/huntress-labs-83f9 · generated 2026-12-12
 
@@ -146,3 +148,5 @@ _This vendor's subsidiaries are listed on its [Portfolio tab](https://cyberexcha
 
 - Generated at the Pro plan level.
 - Some sections are reduced or omitted in this view, so this document may not reflect all data CyberExchange holds on this entity. The full view is available on the Complete plan and above.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

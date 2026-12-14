@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # OpenCTI
 > Source: https://cyberexchange.ai/products/opencti-4d89 · generated 2026-12-11
 
@@ -67,3 +69,5 @@ Similar solutions to OpenCTI include:
 - Converged Security Operations Console by Ontic
 - TITAN by Intel 471
 - NetWitness Orchestrator by NetWitness
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

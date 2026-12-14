@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # CTI
 > Source: https://cyberexchange.ai/products/cti-f7c9 · generated 2026-12-11
 
@@ -43,3 +45,5 @@ Cyber Threat Intelligence (CTI) by Gatewatcher enhances your detection by provid
 
 - Generated at the Pro plan level.
 - Some sections are reduced or omitted in this view, so this document may not reflect all data CyberExchange holds on this entity. The full view is available on the Complete plan and above.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

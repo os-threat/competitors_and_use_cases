@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # CP-010: SOC personnel
 
 Status: Draft
@@ -99,3 +101,5 @@ You confirmed that usefulness on the laptop is why they keep OS Threat even besi
 ## Open questions
 
 The OCSF plug is a query for summaries. It does not load a CSET questionnaire from the commercial product, and it does not start a sighting by itself. Posture documents and sightings are separate OS Threat work the operator can do on the same laptop.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

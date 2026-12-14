@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # CP-002: Pen testers
 
 Status: Draft
@@ -127,3 +129,5 @@ sqlexploit and nerva are recorded as you spelled them. The step you typed as "up
 Filigran's automated pen-testing cell is yes. This draft does not say OS Threat is the only product that can run a pen test. The listed difference is the open CLI catalogue, the one context graph, and the agent behaviour you described.
 
 The specialised interface, the stealth quality, the CAIRN improvement, and the narrative Mermaid report are not described in `OS-Scan.md`. They stay Confirmed by the user until the profile records them.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

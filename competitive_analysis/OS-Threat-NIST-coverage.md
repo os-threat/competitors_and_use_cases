@@ -1,10 +1,12 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # NIST CSF coverage
 
 Category coverage for the month-12 OS Threat portfolio against the competitor extracts in `sources/.seed/`. A **yes** means that product or company page lists the category. An empty cell means the page does not list it. This is the same marking the competitor pages use. There is no 0–5 score. A finer scale can replace these cells when there is evidence for it.
 
 Flashpoint Ignite has no NIST section in its extract, so its column is empty. `PR.IR` and `PR.PS` appear only on vendor pages whose product column is blank, so they are in the company table and not in the product tables.
 
-OS Threat's yes-cells are the union of [OS-Triage.md](OS-Triage.md), [OS-Scan.md](OS-Scan.md), [OS-Alert.md](OS-Alert.md), and [OS-Threat-platform.md](OS-Threat-platform.md). Filigran's yes-cells are the union of OpenCTI, OpenBAS, and OpenERM, which matches the Filigran vendor page.
+OS Threat's yes-cells are the union of [OS-Triage.md](../os_threat_profile/OS-Triage.md), [OS-Scan.md](../os_threat_profile/OS-Scan.md), [OS-Alert.md](../os_threat_profile/OS-Alert.md), and [OS-Threat-platform.md](../os_threat_profile/OS-Threat-platform.md). Filigran's yes-cells are the union of OpenCTI, OpenBAS, and OpenERM, which matches the Filigran vendor page.
 
 ## Company portfolios
 
@@ -75,3 +77,5 @@ These are the `01_` products. OS Threat and OpenCTI are repeated so the row can 
 On listed NIST categories, the OS Threat portfolio is broader than every individual product in the seed set. It is not broader than Filigran. Filigran lists nine categories across OpenCTI, OpenBAS, and OpenERM. OS Threat lists eight. The difference is two categories, not a tie: Filigran lists `ID.IM` and `PR.AT`, and OS Threat lists `ID.AM`.
 
 The grid does not measure the incident dialects, the four OS-Triage iframes (Attack Navigator, ATLAS Navigator, Malware MBC Navigator, Attack Flow Builder), the OCSF handoff, or the OS-Scan context graph. Those are features on the profiles. They are not NIST categories, and they are not scored 0–5 here.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

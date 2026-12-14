@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # CP-007: Incident responders
 
 Status: Draft
@@ -111,3 +113,5 @@ You confirmed that these are reasons to keep OS Threat on the laptop even when t
 The survey does not print a percentage who have only a SIEM and EDR. EPP deployment, the SIEM integration layer, and SOAR use are three separate figures. This draft does not add them together.
 
 "Simpler NIST reports" is your description of the CSET work. The profile calls CSET's output the NIST posture report from CSET's own standards set. It does not say "simpler," and it does not say CSET is mandatory compliance reporting.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

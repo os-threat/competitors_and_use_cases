@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # CP-008: Managed service providers
 
 Status: Draft
@@ -99,3 +101,5 @@ The sources state no time saved, percentage lift, or return.
 ## Open questions
 
 The profile does not say that a managed service provider is a user, and it does not say that reporting to a national authority is required of them. This draft treats both as your description of the situation. The send itself is the TAXII path `OS-Triage.md` already records.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # CP-004: Threat hunters
 
 Status: Draft
@@ -106,3 +108,5 @@ You confirmed that this is a very useful laptop tool for a threat hunter. The so
 The inbound intel interface is a holding assumption. When you do want it in the product set, it needs a home. The profiles today only describe TAXII and MISP as the way a finished record is sent out.
 
 OCSF queries for rules that fired in combinations are narrower than the profile sentence, which is critical OCSF summaries from the SIEM. This draft uses your wording for the hunter and leaves the profile sentence as the mechanism underneath.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

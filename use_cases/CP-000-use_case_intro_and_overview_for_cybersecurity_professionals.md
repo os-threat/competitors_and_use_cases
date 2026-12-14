@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # CP-000: Use cases for cybersecurity professionals
 
 Status: Draft
@@ -137,3 +139,5 @@ Works at MITRE, at OASIS, or on a cybersecurity standard. One app holds the OASI
 Uses it whenever they must show the standard in a record. Selects the objects, copies them onto the incident or sighting, and shows the neighbouring standards in the same install.
 
 Stays with one upstream project when the task is that project alone: Attack Navigator, a STIX store, or Caldera as an exercise tool. Uses OpenBAS for the exercise-feedback and training loop. Stays with Filigran when the body needs a vendor at that scale.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

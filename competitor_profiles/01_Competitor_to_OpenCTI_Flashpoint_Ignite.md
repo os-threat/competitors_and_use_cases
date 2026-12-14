@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # Flashpoint Ignite
 > Source: https://cyberexchange.ai/products/flashpoint-ignite-ae95 · generated 2026-12-11
 
@@ -35,3 +37,5 @@ Flashpoint Ignite accelerates cross-functional risk mitigation and threat detect
 
 - Generated at the Pro plan level.
 - Some sections are reduced or omitted in this view, so this document may not reflect all data CyberExchange holds on this entity. The full view is available on the Complete plan and above.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

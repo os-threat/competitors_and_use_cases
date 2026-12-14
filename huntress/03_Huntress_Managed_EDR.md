@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # Huntress Managed EDR
 > Source: https://cyberexchange.ai/products/huntress-managed-edr-f4b6 · generated 2026-12-12
 
@@ -78,3 +80,4 @@ Combines advanced threat detection capabilities with 24/7 SOC oversight to ident
 - Generated at the Pro plan level.
 - Some sections are reduced or omitted in this view, so this document may not reflect all data CyberExchange holds on this entity. The full view is available on the Complete plan and above.
 
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

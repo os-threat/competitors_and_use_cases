@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # OpenBAS
 > Source: https://cyberexchange.ai/products/openbas-4d89 · generated 2026-12-11
 
@@ -58,3 +60,5 @@ Some similar breach-and-attack simulation solutions are:
 - CyberGround — CybergymIEC
 - The Picus Platform — Picus Security
 - Cyber Range — CDeX
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

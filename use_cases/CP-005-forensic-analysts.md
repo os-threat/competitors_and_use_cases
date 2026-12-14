@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # CP-005: Forensic analysts
 
 Status: Draft
@@ -98,3 +100,5 @@ The sources state no time saved, percentage lift, or return.
 "witho other tools" is read here as "with other tools": the analysis stays in the log and disk tools, and OS Threat reports the results. If you meant "without other tools", the draft has the emphasis backwards.
 
 The profile does not describe a narrative export from a STIX incident. The OS-Scan narrative, confirmed earlier, is generated from a context graph. This export is a separate confirmation.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

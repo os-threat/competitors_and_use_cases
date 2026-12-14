@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # CP-012: Information-sharing community
 
 Status: Draft
@@ -130,3 +132,5 @@ The sources state no time saved, percentage lift, or return.
 The profile writes intel sharing as "TAXII / MISP", one line. You called them two gateways. This draft follows your wording and does not split them into two products.
 
 CSET and a finished playbook do not automatically become paragraphs of the STIX description. The member uses them so that data exists to put into the report.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

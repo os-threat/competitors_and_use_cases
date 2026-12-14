@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # TITAN
 > Source: https://cyberexchange.ai/products/titan-281a · generated 2026-12-11
 
@@ -60,3 +62,5 @@ TITAN by Intel 471 is a centralized cyber threat intelligence platform that deli
 
 - Generated at the Pro plan level.
 - Some sections are reduced or omitted in this view, so this document may not reflect all data CyberExchange holds on this entity. The full view is available on the Complete plan and above.
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)

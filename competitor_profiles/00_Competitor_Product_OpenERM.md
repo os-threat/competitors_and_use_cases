@@ -1,3 +1,5 @@
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
+
 # OpenERM
 > Source: https://cyberexchange.ai/products/openerm-4d89 · generated 2026-12-11
 
@@ -41,3 +43,5 @@ Similar solutions to OpenERM include:
 - Risk Management — Vanta
 - Threat To Risk Compass — Elemendar
 - Third-Party Risk Exchange — OneTrust
+
+[← Back to README](https://github.com/os-threat/competitors_and_use_cases/blob/main/README.md)
