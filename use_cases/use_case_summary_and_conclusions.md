@@ -90,6 +90,24 @@ Information-sharing members and standards-group participants lead both lists, at
 
 Three personas score regular use above install: threat hunters (60% install, 80% use), incident responders (60%, 80%), and SOC personnel (20%, 80%). Four score install above use: forensic analysts (60%, 40%), CSIRT members (80%, 60%), managed service providers (40%, 20%), and cybersecurity analysts (80%, 60%). The other six are level on both axes.
 
+Each series is its own chart. A second bar series in the same Mermaid chart overlaps the first, so install and regular use stay apart. The axis runs from 0% to 100%. No scored persona sits at 0%.
+
+```mermaid
+xychart-beta horizontal
+    title "Professionals who install"
+    x-axis ["CP-001", "CP-002", "CP-003", "CP-004", "CP-005", "CP-006", "CP-007", "CP-008", "CP-009", "CP-010", "CP-011", "CP-012", "CP-013"]
+    y-axis "Share of the persona (%)" 0 --> 100
+    bar [80, 80, 80, 60, 60, 80, 60, 40, 80, 20, 80, 100, 100]
+```
+
+```mermaid
+xychart-beta horizontal
+    title "Professionals who use it regularly"
+    x-axis ["CP-001", "CP-002", "CP-003", "CP-004", "CP-005", "CP-006", "CP-007", "CP-008", "CP-009", "CP-010", "CP-011", "CP-012", "CP-013"]
+    y-axis "Share of the persona (%)" 0 --> 100
+    bar [80, 80, 80, 80, 40, 60, 80, 20, 80, 80, 60, 100, 100]
+```
+
 ## Cybersecurity education
 
 Four personas. All scored.
@@ -111,6 +129,22 @@ All four sit at 80%: [CE-001](CE-001-university-lecturers.md) university lecture
 - **Regular use.** 65% (260 ÷ 4).
 
 This category follows the general pattern. Every persona is scored to install. SANS lecturers also use it regularly at that same 80%. The other three drop to 60% regular use.
+
+```mermaid
+xychart-beta horizontal
+    title "Education personas who install"
+    x-axis ["CE-001", "CE-002", "CE-003", "CE-004"]
+    y-axis "Share of the persona (%)" 0 --> 100
+    bar [80, 80, 80, 80]
+```
+
+```mermaid
+xychart-beta horizontal
+    title "Education personas who use it regularly"
+    x-axis ["CE-001", "CE-002", "CE-003", "CE-004"]
+    y-axis "Share of the persona (%)" 0 --> 100
+    bar [60, 60, 80, 60]
+```
 
 ## Enterprises
 
@@ -138,6 +172,22 @@ Five personas are scored. [ENT-001](ENT-001-universities-and-colleges.md) Univer
 - **Regular use.** 84% (420 ÷ 5).
 
 OASIS leads install, at 100%, and shares the lead on regular use with MITRE. MITRE is the persona that lifts the use share: 60% install, 100% regular use. SANS and the standards and open-source backers are level at 80% on both. Five Eyes critical industry is level at 60% on both.
+
+```mermaid
+xychart-beta horizontal
+    title "Enterprises who install"
+    x-axis ["ENT-002", "ENT-003", "ENT-004", "ENT-005", "ENT-006"]
+    y-axis "Share of the persona (%)" 0 --> 100
+    bar [80, 80, 60, 60, 100]
+```
+
+```mermaid
+xychart-beta horizontal
+    title "Enterprises who use it regularly"
+    x-axis ["ENT-002", "ENT-003", "ENT-004", "ENT-005", "ENT-006"]
+    y-axis "Share of the persona (%)" 0 --> 100
+    bar [80, 80, 60, 100, 100]
+```
 
 ## Across all categories
 
@@ -173,3 +223,19 @@ The two overall means match. Education pulls install above regular use (80% agai
 Three personas are first on both axes, at 100%: information-sharing members, standards-group participants, and OASIS. MITRE joins them on regular use only.
 
 The lowest install share is SOC personnel, at 20%. The lowest regular-use share is managed service providers, at 20%.
+
+```mermaid
+xychart-beta horizontal
+    title "All scored personas who install"
+    x-axis ["CP-001", "CP-002", "CP-003", "CP-004", "CP-005", "CP-006", "CP-007", "CP-008", "CP-009", "CP-010", "CP-011", "CP-012", "CP-013", "CE-001", "CE-002", "CE-003", "CE-004", "ENT-002", "ENT-003", "ENT-004", "ENT-005", "ENT-006"]
+    y-axis "Share of the persona (%)" 0 --> 100
+    bar [80, 80, 80, 60, 60, 80, 60, 40, 80, 20, 80, 100, 100, 80, 80, 80, 80, 80, 80, 60, 60, 100]
+```
+
+```mermaid
+xychart-beta horizontal
+    title "All scored personas who use it regularly"
+    x-axis ["CP-001", "CP-002", "CP-003", "CP-004", "CP-005", "CP-006", "CP-007", "CP-008", "CP-009", "CP-010", "CP-011", "CP-012", "CP-013", "CE-001", "CE-002", "CE-003", "CE-004", "ENT-002", "ENT-003", "ENT-004", "ENT-005", "ENT-006"]
+    y-axis "Share of the persona (%)" 0 --> 100
+    bar [80, 80, 80, 80, 40, 60, 80, 20, 80, 80, 60, 100, 100, 60, 60, 80, 60, 80, 80, 60, 100, 100]
+```
